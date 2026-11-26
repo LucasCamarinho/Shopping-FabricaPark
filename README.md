@@ -3,8 +3,6 @@ Website institucional para o Fábrica Park em Petrópolis (RJ), reunindo gastron
 
 # Fábrica Park — Website Institucional
 
-Site institucional desenvolvido para o **Fábrica Park**, espaço de gastronomia, lazer, serviços e hospedagem localizado no centro histórico de Petrópolis - RJ.
-
 🌐 **Acesse o site:** [fabricapark.free.nf](https://fabricapark.free.nf/)
 
 ## Funcionalidades e Seções
